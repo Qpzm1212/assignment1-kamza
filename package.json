@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-kamza",
+  "version": "1.0.0",
+  "description": "Contacts REST API in pure Node.js (Assignment 1, variant 8)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {}
+}
