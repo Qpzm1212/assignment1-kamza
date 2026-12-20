@@ -1,0 +1,47 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "name": "Aibek Nurlybek",
+    "email": "aibek@example.com",
+    "phone": "+77011112233",
+    "group": "work",
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "name": "Dana Serik",
+    "email": "dana@example.com",
+    "phone": "+77022223344",
+    "group": "friends",
+    "createdAt": "2026-12-16T10:30:00.000Z",
+    "updatedAt": "2026-12-16T10:30:00.000Z"
+  },
+  {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "name": "Marat Kamza",
+    "email": "marat@example.com",
+    "phone": "+77053334455",
+    "group": "family",
+    "createdAt": "2026-12-17T12:15:00.000Z",
+    "updatedAt": "2026-12-17T12:15:00.000Z"
+  },
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "name": "Timur Alimov",
+    "email": "timur@example.com",
+    "phone": "+77774445566",
+    "group": "work",
+    "createdAt": "2026-12-18T14:45:00.000Z",
+    "updatedAt": "2026-12-18T14:45:00.000Z"
+  },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "name": "Alina Bekturova",
+    "email": "alina@example.com",
+    "phone": "+77085556677",
+    "group": "friends",
+    "createdAt": "2026-12-19T16:20:00.000Z",
+    "updatedAt": "2026-12-19T16:20:00.000Z"
+  }
+]
