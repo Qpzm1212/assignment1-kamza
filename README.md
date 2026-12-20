@@ -32,4 +32,5 @@ By default, the server listens on `http://localhost:3000` (or `process.env.PORT`
 
 ## AI Usage Statement
 
-Gemini was used to assist with project structure planning, boilerplate generation, validation logic review, and Postman collection formatting. All code was reviewed and tested locally.
+Gemini was used to assist with project structure planning
+
